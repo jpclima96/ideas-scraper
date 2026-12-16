@@ -1,5 +1,37 @@
 [
  {
+  "id": "f71c11482183",
+  "title": "On-demand design team for websites and brands | Kernly Design - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/104874-on-demand-design-team-for-websites-and-brands-kernly-design",
+  "source": "landbook",
+  "thumb": "thumbs/f71c11482183.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "f2fcf96dbeab",
+  "title": "Enlighten — When data is siloed, so is the truth. - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/104690-enlighten-when-data-is-siloed-so-is-the-truth",
+  "source": "landbook",
+  "thumb": "thumbs/f2fcf96dbeab.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
   "id": "d58af000773a",
   "title": "Lighter - Webflow HTML Website Template - Template design inspiration",
   "author": "",
@@ -63,6 +95,21 @@
   "collected_at": "2026-12-16"
  },
  {
+  "id": "c4212af664a9",
+  "title": "Link to project - Atlas Vaca Muerta - Micrositio DV3",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259455513/Atlas-Vaca-Muerta-Micrositio-DV3?tracking_source=search_projects%7Cweb+design",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "other",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
   "id": "afe77d3cd909",
   "title": "https://www.behance.net/gallery/258466967/Breakpoint-Tennis-club-Website?tracking_source=search_projects|web+design&l=5&bid=348107",
   "author": "",
@@ -78,10 +125,70 @@
   "collected_at": "2026-12-16"
  },
  {
+  "id": "ae0d248c73a5",
+  "title": "https://www.behance.net/gallery/259455513/Atlas-Vaca-Muerta-Micrositio-DV3?tracking_source=search_projects|web+design&l=15&bid=346947",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259455513/Atlas-Vaca-Muerta-Micrositio-DV3?tracking_source=search_projects|web+design&l=15&bid=346947",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "other",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "adabe39eb99c",
+  "title": "https://www.behance.net/gallery/259393983/Fleet-Track-Fleet-management-Dashboard-Web-Mobile?tracking_source=search_projects|mobile+app+ui&l=7",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259393983/Fleet-Track-Fleet-management-Dashboard-Web-Mobile?tracking_source=search_projects|mobile+app+ui&l=7",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "dashboard",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "ad28360bc8cc",
+  "title": "https://www.behance.net/gallery/259035503/Timo-Project-Management-App-for-Designers?tracking_source=search_projects|mobile+app+ui&l=12",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259035503/Timo-Project-Management-App-for-Designers?tracking_source=search_projects|mobile+app+ui&l=12",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
   "id": "9343b43fa72f",
   "title": "https://www.behance.net/gallery/257954667/arca-Save-anything-Ask-later?tracking_source=search_projects|mobile+app+ui&l=14",
   "author": "",
   "url": "https://www.behance.net/gallery/257954667/arca-Save-anything-Ask-later?tracking_source=search_projects|mobile+app+ui&l=14",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "82ca5253f8c5",
+  "title": "https://www.behance.net/gallery/139447503/Science-Hub-UI-UX-DATA-DRIVEN-PROTOTYPE-DESIGN?tracking_source=search_projects|mobile+app+ui&l=10&bid=348609",
+  "author": "",
+  "url": "https://www.behance.net/gallery/139447503/Science-Hub-UI-UX-DATA-DRIVEN-PROTOTYPE-DESIGN?tracking_source=search_projects|mobile+app+ui&l=10&bid=348609",
   "source": "behance",
   "thumb": "",
   "platform": "mobile",
@@ -124,10 +231,40 @@
   "collected_at": "2026-12-16"
  },
  {
+  "id": "77b9bd09a6e4",
+  "title": "https://www.behance.net/gallery/259825919/E-commerce-UIUX-Case-Study?tracking_source=search_projects|mobile+app+ui&l=5&bid=348809",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259825919/E-commerce-UIUX-Case-Study?tracking_source=search_projects|mobile+app+ui&l=5&bid=348809",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
   "id": "74d04472c04d",
   "title": "Link to project - Science Hub / UI-UX DATA DRIVEN PROTOTYPE DESIGN",
   "author": "",
   "url": "https://www.behance.net/gallery/139447503/Science-Hub-UI-UX-DATA-DRIVEN-PROTOTYPE-DESIGN?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "7316926ed954",
+  "title": "https://www.behance.net/gallery/256472377/Cubee-a-Mobile-App-for-Home-Energy-UI-UX-Design?tracking_source=search_projects|mobile+app+ui&l=9",
+  "author": "",
+  "url": "https://www.behance.net/gallery/256472377/Cubee-a-Mobile-App-for-Home-Energy-UI-UX-Design?tracking_source=search_projects|mobile+app+ui&l=9",
   "source": "behance",
   "thumb": "",
   "platform": "mobile",
@@ -185,6 +322,37 @@
   "collected_at": "2026-12-16"
  },
  {
+  "id": "5325dc11b7b1",
+  "title": "AUREA – Webflow HTML website template - Template design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/105112-aurea-webflow-html-website-template",
+  "source": "landbook",
+  "thumb": "thumbs/5325dc11b7b1.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "4df7d8c0f67a",
+  "title": "Link to project - E-commerce UI/UX Case Study",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259825919/E-commerce-UIUX-Case-Study?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
   "id": "430fd834af70",
   "title": "https://www.behance.net/gallery/258365315/RUNOUT-Drop-07-Web-Design-Concept?tracking_source=search_projects|web+design&l=14",
   "author": "",
@@ -230,6 +398,22 @@
   "collected_at": "2026-12-16"
  },
  {
+  "id": "1f61bb4eaf8a",
+  "title": "Nova Pharmaceuticals Australasia · Bringing medicine closer - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/103643-nova-pharmaceuticals-australasia-bringing-medicine-closer",
+  "source": "landbook",
+  "thumb": "thumbs/1f61bb4eaf8a.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
   "id": "1eb0517af59a",
   "title": "Link to project - Breakpoint | Tennis club | Website",
   "author": "",
@@ -256,6 +440,37 @@
   "styles": [],
   "tags": [
    "web design"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "1954a9ef45d3",
+  "title": "https://www.behance.net/gallery/258512489/Qirsh-Website?tracking_source=search_projects|web+design&l=14",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258512489/Qirsh-Website?tracking_source=search_projects|web+design&l=14",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-16"
+ },
+ {
+  "id": "0e9787a6b57b",
+  "title": "Moneta for Mac — Build in public without stopping to write - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/104774-moneta-for-mac-build-in-public-without-stopping-to-write",
+  "source": "landbook",
+  "thumb": "thumbs/0e9787a6b57b.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
   ],
   "collected_at": "2026-12-16"
  },
