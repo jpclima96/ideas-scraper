@@ -1,5 +1,298 @@
 [
  {
+  "id": "facadb946d5f",
+  "title": "https://www.behance.net/gallery/258589873/Vertex-Fitness-Gym-Fitness-Website-UIUX-Design?tracking_source=search_projects|mobile+app+ui&l=10&bid=350217",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258589873/Vertex-Fitness-Gym-Fitness-Website-UIUX-Design?tracking_source=search_projects|mobile+app+ui&l=10&bid=350217",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "e0bbb772826d",
+  "title": "https://www.behance.net/gallery/259138033/SalesNinja-UiUx-case-study?tracking_source=search_projects|mobile+app+ui&l=15&bid=350029",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259138033/SalesNinja-UiUx-case-study?tracking_source=search_projects|mobile+app+ui&l=15&bid=350029",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "de8a746e22e2",
+  "title": "https://www.behance.net/gallery/259138033/SalesNinja-UiUx-case-study?tracking_source=search_projects|web+design&l=10&bid=350029",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259138033/SalesNinja-UiUx-case-study?tracking_source=search_projects|web+design&l=10&bid=350029",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "other",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "d095658ad65a",
+  "title": "Legora | Collaborative AI for legal work - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/105128-legora-collaborative-ai-for-legal-work",
+  "source": "landbook",
+  "thumb": "thumbs/d095658ad65a.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "cfc4d343bb06",
+  "title": "Link to project - SalesNinja Ui/Ux case study",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259138033/SalesNinja-UiUx-case-study?tracking_source=search_projects%7Cweb+design",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "other",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "c324f4da3072",
+  "title": "https://www.behance.net/gallery/259576887/premotio-Naming-Identity-Motion-Website?tracking_source=search_projects|web+design&l=13",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259576887/premotio-Naming-Identity-Motion-Website?tracking_source=search_projects|web+design&l=13",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [
+   "animation"
+  ],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "ba49fa2ee455",
+  "title": "The Big Lime | Brand and commerce studio in London, Paris and Dubai - Portfolio design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/105228-the-big-lime-brand-and-commerce-studio-in-london-paris-and-dubai",
+  "source": "landbook",
+  "thumb": "thumbs/ba49fa2ee455.webp",
+  "platform": "web",
+  "type": "portfolio",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "7eae8c698b57",
+  "title": "https://www.behance.net/gallery/258077473/Skygo-App-UIUX-Case-Study?tracking_source=search_projects|mobile+app+ui&l=5&bid=349189",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258077473/Skygo-App-UIUX-Case-Study?tracking_source=search_projects|mobile+app+ui&l=5&bid=349189",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "7e382ebf4366",
+  "title": "https://www.behance.net/gallery/259180065/VOID-UIUX-DESIGN-E-Commerce-Website?tracking_source=search_projects|web+design&l=14",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259180065/VOID-UIUX-DESIGN-E-Commerce-Website?tracking_source=search_projects|web+design&l=14",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "71770c220422",
+  "title": "Link to project - premotio — Naming, Identity, Motion & Website",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259576887/premotio-Naming-Identity-Motion-Website?tracking_source=search_projects%7Cweb+design",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [
+   "animation"
+  ],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "6fc658cb7257",
+  "title": "https://www.behance.net/gallery/251907143/ESSENCE-Furniture-E-Commerce-Website-Design?tracking_source=search_projects|web+design&l=9",
+  "author": "",
+  "url": "https://www.behance.net/gallery/251907143/ESSENCE-Furniture-E-Commerce-Website-Design?tracking_source=search_projects|web+design&l=9",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "6c374c88f108",
+  "title": "https://www.behance.net/gallery/256472377/Cubee-a-Mobile-App-for-Home-Energy-UI-UX-Design?tracking_source=search_projects|mobile+app+ui&l=13",
+  "author": "",
+  "url": "https://www.behance.net/gallery/256472377/Cubee-a-Mobile-App-for-Home-Energy-UI-UX-Design?tracking_source=search_projects|mobile+app+ui&l=13",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "67034c8aaf42",
+  "title": "Link to project - Vertex Fitness – Gym & Fitness Website UI/UX Design",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258589873/Vertex-Fitness-Gym-Fitness-Website-UIUX-Design?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "5a93d96a68a4",
+  "title": "The performance layer for enterprise AI · Orchestra - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/105157-the-performance-layer-for-enterprise-ai-orchestra",
+  "source": "landbook",
+  "thumb": "thumbs/5a93d96a68a4.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "49b0805a9b08",
+  "title": "Link to project - SalesNinja Ui/Ux case study",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259138033/SalesNinja-UiUx-case-study?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "3856867a5731",
+  "title": "https://www.behance.net/gallery/252611015/KONTOUR-STUDIOS-Website-Brand-Identity?tracking_source=search_projects|web+design&l=5&bid=349399",
+  "author": "",
+  "url": "https://www.behance.net/gallery/252611015/KONTOUR-STUDIOS-Website-Brand-Identity?tracking_source=search_projects|web+design&l=5&bid=349399",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "337c18ea10a2",
+  "title": "Odd Ritual - A Modern Expression of Heritage - Ecommerce design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/93760-odd-ritual-a-a-modern-expression-of-heritage-oddritual",
+  "source": "landbook",
+  "thumb": "thumbs/337c18ea10a2.webp",
+  "platform": "web",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "2ab6c0178fd4",
+  "title": "https://www.behance.net/gallery/241229103/Prismal-Task-Management-platform?tracking_source=search_projects|web+design&l=15&bid=349551",
+  "author": "",
+  "url": "https://www.behance.net/gallery/241229103/Prismal-Task-Management-platform?tracking_source=search_projects|web+design&l=15&bid=349551",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "other",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
+  "id": "015e9c0c52b4",
+  "title": "https://www.behance.net/gallery/259540725/NeutronX-Crypto-Wallet-App-Web-UIUX-Case-Study?tracking_source=search_projects|mobile+app+ui&l=12",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259540725/NeutronX-Crypto-Wallet-App-Web-UIUX-Case-Study?tracking_source=search_projects|mobile+app+ui&l=12",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-18"
+ },
+ {
   "id": "d83892338df9",
   "title": "Pacer Intelligence — Your model. Trains itself. Ships better. - Landing design inspiration",
   "author": "",
