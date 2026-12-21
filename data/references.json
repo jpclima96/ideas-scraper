@@ -1,5 +1,256 @@
 [
  {
+  "id": "f61b80cc3f3b",
+  "title": "https://www.behance.net/gallery/259868777/Glass-Craft-Corporate-Website-Design?tracking_source=search_projects|web+design&l=5&bid=350701",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259868777/Glass-Craft-Corporate-Website-Design?tracking_source=search_projects|web+design&l=5&bid=350701",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [
+   "glassmorphism"
+  ],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "e0e0f66544f0",
+  "title": "Link to project - Ai Dating app design",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259925207/Ai-Dating-app-design?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "dd0c5829e354",
+  "title": "https://www.behance.net/gallery/259180065/VOID-UIUX-DESIGN-E-Commerce-Website?tracking_source=search_projects|web+design&l=9",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259180065/VOID-UIUX-DESIGN-E-Commerce-Website?tracking_source=search_projects|web+design&l=9",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "d29a5ce3ff5c",
+  "title": "https://www.behance.net/gallery/260105759/HeyPark-UIUX-Design-Parking-App-Cars-App?tracking_source=search_projects|mobile+app+ui&l=15&bid=352939",
+  "author": "",
+  "url": "https://www.behance.net/gallery/260105759/HeyPark-UIUX-Design-Parking-App-Cars-App?tracking_source=search_projects|mobile+app+ui&l=15&bid=352939",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "c87c774cec29",
+  "title": "Link to project - CHACHA - UX/UI, 3D & Dev",
+  "author": "",
+  "url": "https://www.behance.net/gallery/254951197/CHACHA-UXUI-3D-Dev?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [
+   "3d"
+  ],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "8f089a245878",
+  "title": "Zenarate - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/105304-zenarate",
+  "source": "landbook",
+  "thumb": "thumbs/8f089a245878.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "8d2b96f0de04",
+  "title": "Enterprise voice AI: STT, TTS & agent APIs | Deepgram - Landing design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/105290-enterprise-voice-ai-stt-tts-and-agent-apis-deepgram",
+  "source": "landbook",
+  "thumb": "thumbs/8d2b96f0de04.webp",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "8ad4b66cd1ac",
+  "title": "https://www.behance.net/gallery/259576887/premotio-Naming-Identity-Motion-Website?tracking_source=search_projects|web+design&l=14",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259576887/premotio-Naming-Identity-Motion-Website?tracking_source=search_projects|web+design&l=14",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [
+   "animation"
+  ],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "7f855d0a889f",
+  "title": "https://www.behance.net/gallery/258365315/RUNOUT-Drop-07-Web-Design-Concept?tracking_source=search_projects|web+design&l=8",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258365315/RUNOUT-Drop-07-Web-Design-Concept?tracking_source=search_projects|web+design&l=8",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "other",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "518d9524ee7e",
+  "title": "https://www.behance.net/gallery/257937121/Healthcare-App-Patient-Dashboard-Healthtech-Branding?tracking_source=search_projects|mobile+app+ui&l=13",
+  "author": "",
+  "url": "https://www.behance.net/gallery/257937121/Healthcare-App-Patient-Dashboard-Healthtech-Branding?tracking_source=search_projects|mobile+app+ui&l=13",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "dashboard",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "4ec82e38f95a",
+  "title": "https://www.behance.net/gallery/254951197/CHACHA-UXUI-3D-Dev?tracking_source=search_projects|mobile+app+ui&l=10&bid=353063",
+  "author": "",
+  "url": "https://www.behance.net/gallery/254951197/CHACHA-UXUI-3D-Dev?tracking_source=search_projects|mobile+app+ui&l=10&bid=353063",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [
+   "3d"
+  ],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "4d5713a7259c",
+  "title": "BelliWelli - Ecommerce design inspiration",
+  "author": "",
+  "url": "https://land-book.com/websites/101153-belliwelli",
+  "source": "landbook",
+  "thumb": "thumbs/4d5713a7259c.webp",
+  "platform": "web",
+  "type": "ecommerce",
+  "styles": [],
+  "tags": [
+   "web",
+   "website"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "49b3c396de00",
+  "title": "https://www.behance.net/gallery/258817323/Radic-Website-Design?tracking_source=search_projects|web+design&l=15&bid=353099",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258817323/Radic-Website-Design?tracking_source=search_projects|web+design&l=15&bid=353099",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "423e79d82c6d",
+  "title": "Link to project - HeyPark: UI/UX Design | Parking App | Cars App",
+  "author": "",
+  "url": "https://www.behance.net/gallery/260105759/HeyPark-UIUX-Design-Parking-App-Cars-App?tracking_source=search_projects%7Cmobile+app+ui",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "24b7d917656c",
+  "title": "https://www.behance.net/gallery/259925207/Ai-Dating-app-design?tracking_source=search_projects|mobile+app+ui&l=5&bid=352977",
+  "author": "",
+  "url": "https://www.behance.net/gallery/259925207/Ai-Dating-app-design?tracking_source=search_projects|mobile+app+ui&l=5&bid=352977",
+  "source": "behance",
+  "thumb": "",
+  "platform": "mobile",
+  "type": "app",
+  "styles": [],
+  "tags": [
+   "mobile app ui"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
+  "id": "04301950de7e",
+  "title": "Link to project - Radic — Website Design",
+  "author": "",
+  "url": "https://www.behance.net/gallery/258817323/Radic-Website-Design?tracking_source=search_projects%7Cweb+design",
+  "source": "behance",
+  "thumb": "",
+  "platform": "web",
+  "type": "landing",
+  "styles": [],
+  "tags": [
+   "web design"
+  ],
+  "collected_at": "2026-12-21"
+ },
+ {
   "id": "e5274a934460",
   "title": "https://www.behance.net/gallery/175621929/Loxsa-App?tracking_source=search_projects|mobile+app+ui&l=8",
   "author": "",
